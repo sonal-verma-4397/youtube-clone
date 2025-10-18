@@ -1,0 +1,47 @@
+.nav{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+  cursor: pointer;
+}
+.nav img{
+    padding-left: 5px;
+    width: 30px;
+}
+.nav .logo{
+    width: 100px;
+}
+
+.nav .inp-box{
+  width: 30rem;
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border: 1px solid gray;
+  border-radius: 20px;
+
+}
+.nav .inp-box input{
+  border: none;
+  font-size: 20px;
+  outline: none;
+
+}
+.nav img{
+  object-fit: cover;
+}
+.nav .right-nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav .right-nav img{
+    width: 30px;
+    object-fit: contain
+}
+.nav .right-nav .profile{
+    width: 20%;
+    border-radius: 50%;
+}

@@ -1,0 +1,35 @@
+.sidebar{
+    width: fit-content;
+    height: 100vh;
+    padding: 10px;
+}
+.sidebar .upper div{
+    display: flex;
+    margin-bottom: 30px;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+.sidebar .upper div span{
+    font-size: 20px;
+}
+.sidebar .upper img{
+    width: 12%;
+    object-fit: cover;
+}
+.sidebar .lower div{
+   display: flex;
+   margin-top: 20px;
+   align-items: center;
+   gap: 8px;
+   cursor: pointer;
+}
+.sidebar .lower div span{
+    font-size: 20px;
+}
+
+.sidebar .lower img{
+    width: 15%;
+    border-radius: 50%;
+    object-fit: cover;
+}
